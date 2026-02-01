@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temp / backup
+*.bak
+*.tmp
+
+# OS
+.DS_Store
+
+# App runtime exports
+2026-*/
