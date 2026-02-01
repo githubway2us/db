@@ -1,0 +1,62 @@
+[INFO] [REPLACE] ลบข้อมูลเก่าใน users
+[INFO] ย้ายข้อมูลสำเร็จ 7 แถว → users
+[OK] users
+[INFO] [REPLACE] ลบข้อมูลเก่าใน drivers
+[INFO] ย้ายข้อมูลสำเร็จ 15 แถว → drivers
+[OK] drivers
+[INFO] [REPLACE] ลบข้อมูลเก่าใน vehicles
+[INFO] ย้ายข้อมูลสำเร็จ 23 แถว → vehicles
+[OK] vehicles
+[INFO] [REPLACE] ลบข้อมูลเก่าใน customers
+[INFO] ย้ายข้อมูลสำเร็จ 28 แถว → customers
+[OK] customers
+[INFO] ปิดการเชื่อมต่อฐานข้อมูลทั้งหมด
+[INFO] [REPLACE] ลบข้อมูลเก่าใน users
+[INFO] ย้ายข้อมูลสำเร็จ 7 แถว → users
+[OK] users
+[INFO] [REPLACE] ลบข้อมูลเก่าใน drivers
+[INFO] ย้ายข้อมูลสำเร็จ 15 แถว → drivers
+[OK] drivers
+[INFO] [REPLACE] ลบข้อมูลเก่าใน vehicles
+[INFO] ย้ายข้อมูลสำเร็จ 23 แถว → vehicles
+[OK] vehicles
+[INFO] [REPLACE] ลบข้อมูลเก่าใน customers
+[INFO] ย้ายข้อมูลสำเร็จ 28 แถว → customers
+[OK] customers
+[INFO] [REPLACE] ลบข้อมูลเก่าใน locations
+[INFO] ย้ายข้อมูลสำเร็จ 416 แถว → locations
+[OK] locations
+[INFO] [REPLACE] ลบข้อมูลเก่าใน products
+[INFO] ย้ายข้อมูลสำเร็จ 2 แถว → products
+[OK] products
+[INFO] ปิดการเชื่อมต่อฐานข้อมูลทั้งหมด
+[INFO] [REPLACE] ลบข้อมูลเก่าใน users
+[INFO] ย้ายข้อมูลสำเร็จ 7 แถว → users
+[OK] users
+[INFO] [REPLACE] ลบข้อมูลเก่าใน drivers
+[INFO] ย้ายข้อมูลสำเร็จ 15 แถว → drivers
+[OK] drivers
+[INFO] [REPLACE] ลบข้อมูลเก่าใน vehicles
+[INFO] ย้ายข้อมูลสำเร็จ 23 แถว → vehicles
+[OK] vehicles
+[INFO] [REPLACE] ลบข้อมูลเก่าใน customers
+[INFO] ย้ายข้อมูลสำเร็จ 28 แถว → customers
+[OK] customers
+[INFO] [REPLACE] ลบข้อมูลเก่าใน locations
+[INFO] ย้ายข้อมูลสำเร็จ 416 แถว → locations
+[OK] locations
+[INFO] [REPLACE] ลบข้อมูลเก่าใน quick_job_parsed
+[OK] quick_job_parsed
+[INFO] [REPLACE] ลบข้อมูลเก่าใน quick_jobs
+[INFO] ย้ายข้อมูลสำเร็จ 25 แถว → quick_jobs
+[OK] quick_jobs
+[INFO] [REPLACE] ลบข้อมูลเก่าใน quick_job_edits
+[INFO] ย้ายข้อมูลสำเร็จ 8 แถว → quick_job_edits
+[OK] quick_job_edits
+[INFO] [REPLACE] ลบข้อมูลเก่าใน products
+[INFO] ย้ายข้อมูลสำเร็จ 2 แถว → products
+[OK] products
+[INFO] [REPLACE] ลบข้อมูลเก่าใน schema_version
+[INFO] ย้ายข้อมูลสำเร็จ 3 แถว → schema_version
+[OK] schema_version
+[INFO] ปิดการเชื่อมต่อฐานข้อมูลทั้งหมด
